@@ -1,0 +1,6 @@
+html, body {
+  min-height: 100vh;
+  /* background: #20cd8d; */
+  font-family: "Nunito", system-ui, -apple-system, Segoe UI, Roboto, Arial,
+    sans-serif;
+}
